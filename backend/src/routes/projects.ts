@@ -14,7 +14,7 @@ router.get('/', async (req, res) => {
 
     if (expertise && typeof expertise === 'string') {
       where.expertise = {
-        has: expertise,
+        contains: expertise,
       };
     }
 
@@ -37,7 +37,12 @@ router.get('/', async (req, res) => {
       },
     });
 
-    res.json(projects);
+    const projectsWithArrays = projects.map(p => ({
+      ...p,
+      expertise: p.expertise.split(','),
+    }));
+
+    res.json(projectsWithArrays);
   } catch (error) {
     res.status(500).json({ error: 'Internal server error' });
   }
@@ -68,7 +73,12 @@ router.get('/:id', async (req, res) => {
       return res.status(404).json({ error: 'Project not found' });
     }
 
-    res.json(project);
+    const projectWithArray = {
+      ...project,
+      expertise: project.expertise.split(','),
+    };
+
+    res.json(projectWithArray);
   } catch (error) {
     res.status(500).json({ error: 'Internal server error' });
   }

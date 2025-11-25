@@ -54,7 +54,7 @@ This is a critical project to ensure patient safety and medical accuracy in our 
 - Strong attention to detail
 - Experience with medical AI systems is a plus
 - Ability to work 10-15 hours per week`,
-        expertise: ['Medicine', 'Research'],
+        expertise: 'Medicine,Research',
         duration: '3 months',
         budget: '$8,000 - $12,000',
         status: 'OPEN',
@@ -74,7 +74,7 @@ Responsibilities:
 - Strong analytical and writing skills
 - Familiarity with contract law preferred
 - 15-20 hours per week commitment`,
-        expertise: ['Law'],
+        expertise: 'Law',
         duration: '6 months',
         budget: '$15,000 - $20,000',
         status: 'OPEN',
@@ -94,7 +94,7 @@ You will:
 - Strong quantitative skills
 - Experience with financial modeling
 - 10-15 hours per week`,
-        expertise: ['Investment Banking', 'Business Analysis'],
+        expertise: 'Investment Banking,Business Analysis',
         duration: '4 months',
         budget: '$10,000 - $15,000',
         status: 'OPEN',
@@ -114,7 +114,7 @@ Tasks:
 - Strong understanding of algorithms and data structures
 - Security and testing expertise preferred
 - 15-20 hours per week`,
-        expertise: ['Software Engineering', 'Data Science'],
+        expertise: 'Software Engineering,Data Science',
         duration: '6 months',
         budget: '$12,000 - $18,000',
         status: 'OPEN',
@@ -134,7 +134,7 @@ Responsibilities:
 - Deep understanding of modern ML techniques
 - Excellent technical writing skills
 - 10-15 hours per week`,
-        expertise: ['Research', 'Machine Learning', 'Data Science'],
+        expertise: 'Research,Machine Learning,Data Science',
         duration: '4 months',
         budget: '$10,000 - $14,000',
         status: 'OPEN',
@@ -154,7 +154,7 @@ You will:
 - Strong UX research background
 - Experience with design systems
 - 10-12 hours per week`,
-        expertise: ['Design', 'Product Management'],
+        expertise: 'Design,Product Management',
         duration: '3 months',
         budget: '$8,000 - $11,000',
         status: 'OPEN',

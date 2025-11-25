@@ -3,7 +3,7 @@ generator client {
 }
 
 datasource db {
-  provider = "postgresql"
+  provider = "sqlite"
   url      = env("DATABASE_URL")
 }
 
@@ -13,7 +13,7 @@ model Expert {
   password      String
   name          String
   title         String?
-  expertise     String[]
+  expertise     String
   bio           String?
   resumeUrl     String?
   linkedinUrl   String?
@@ -41,10 +41,10 @@ model Project {
   title         String
   description   String
   requirements  String
-  expertise     String[]
+  expertise     String
   duration      String
   budget        String?
-  status        ProjectStatus @default(OPEN)
+  status        String @default("OPEN")
   startDate     DateTime?
   endDate       DateTime?
   createdAt     DateTime @default(now())
@@ -59,7 +59,7 @@ model Project {
 model Application {
   id            String   @id @default(cuid())
   coverLetter   String
-  status        ApplicationStatus @default(PENDING)
+  status        String @default("PENDING")
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt
 
@@ -70,18 +70,4 @@ model Application {
   expert        Expert   @relation(fields: [expertId], references: [id])
 
   @@unique([projectId, expertId])
-}
-
-enum ProjectStatus {
-  OPEN
-  IN_PROGRESS
-  COMPLETED
-  CLOSED
-}
-
-enum ApplicationStatus {
-  PENDING
-  REVIEWED
-  ACCEPTED
-  REJECTED
 }

@@ -37,6 +37,7 @@ router.post('/expert/signup', async (req, res) => {
     const expert = await prisma.expert.create({
       data: {
         ...data,
+        expertise: data.expertise.join(','),
         password: hashedPassword,
       },
     });
@@ -50,7 +51,7 @@ router.post('/expert/signup', async (req, res) => {
         email: expert.email,
         name: expert.name,
         title: expert.title,
-        expertise: expert.expertise,
+        expertise: expert.expertise.split(','),
       },
     });
   } catch (error) {
@@ -88,7 +89,7 @@ router.post('/expert/login', async (req, res) => {
         email: expert.email,
         name: expert.name,
         title: expert.title,
-        expertise: expert.expertise,
+        expertise: expert.expertise.split(','),
       },
     });
   } catch (error) {
