@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain Experts for Fine-Tuning AI Models</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ========================================
+         HERO SECTION - Main landing area
+         ======================================== -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Domain Experts for Fine-Tuning AI Models</h1>
+                <p class="hero-subtitle">A talent platform connecting AI labs and AI agent teams with vetted domain experts.</p>
+
+                <!-- Call-to-action buttons -->
+                <div class="cta-buttons">
+                    <button class="btn btn-primary">For AI Labs</button>
+                    <button class="btn btn-secondary">For Experts</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         PROJECTS SECTION - Browse sample projects
+         ======================================== -->
+    <section class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Browse Sample Projects</h2>
+            <p class="section-subtitle">Explore AI projects seeking domain expertise</p>
+
+            <!-- Project grid - 8 sample projects -->
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card" onclick="openProjectModal(0)">
+                    <div class="project-icon">🏥</div>
+                    <h3 class="project-title">Medical AI Review</h3>
+                    <p class="project-brief">Fine-tune diagnostic AI with expert medical knowledge</p>
+                    <div class="project-tags">
+                        <span class="tag">Medicine</span>
+                        <span class="tag">Healthcare</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card" onclick="openProjectModal(1)">
+                    <div class="project-icon">⚖️</div>
+                    <h3 class="project-title">Legal Contract QA</h3>
+                    <p class="project-brief">Train AI to understand complex legal documents</p>
+                    <div class="project-tags">
+                        <span class="tag">Legal</span>
+                        <span class="tag">Compliance</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card" onclick="openProjectModal(2)">
+                    <div class="project-icon">💰</div>
+                    <h3 class="project-title">Financial Analysis Assistant</h3>
+                    <p class="project-brief">Enhance AI with financial domain expertise</p>
+                    <div class="project-tags">
+                        <span class="tag">Finance</span>
+                        <span class="tag">Analytics</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 4 -->
+                <div class="project-card" onclick="openProjectModal(3)">
+                    <div class="project-icon">🔬</div>
+                    <h3 class="project-title">Scientific Research Assistant</h3>
+                    <p class="project-brief">Build AI that understands scientific literature</p>
+                    <div class="project-tags">
+                        <span class="tag">Research</span>
+                        <span class="tag">Academic</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 5 -->
+                <div class="project-card" onclick="openProjectModal(4)">
+                    <div class="project-icon">🏭</div>
+                    <h3 class="project-title">Manufacturing Quality Control</h3>
+                    <p class="project-brief">Train AI for industrial quality inspection</p>
+                    <div class="project-tags">
+                        <span class="tag">Manufacturing</span>
+                        <span class="tag">Quality</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 6 -->
+                <div class="project-card" onclick="openProjectModal(5)">
+                    <div class="project-icon">🎓</div>
+                    <h3 class="project-title">Educational Content Generation</h3>
+                    <p class="project-brief">Create AI tutors with pedagogical expertise</p>
+                    <div class="project-tags">
+                        <span class="tag">Education</span>
+                        <span class="tag">Teaching</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 7 -->
+                <div class="project-card" onclick="openProjectModal(6)">
+                    <div class="project-icon">🌾</div>
+                    <h3 class="project-title">Agricultural Advisory AI</h3>
+                    <p class="project-brief">Develop AI for crop management and farming advice</p>
+                    <div class="project-tags">
+                        <span class="tag">Agriculture</span>
+                        <span class="tag">Sustainability</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 8 -->
+                <div class="project-card" onclick="openProjectModal(7)">
+                    <div class="project-icon">🏗️</div>
+                    <h3 class="project-title">Architecture Planning Assistant</h3>
+                    <p class="project-brief">Train AI with architectural design principles</p>
+                    <div class="project-tags">
+                        <span class="tag">Architecture</span>
+                        <span class="tag">Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         PROJECT MODAL - Shows detailed project info
+         Hidden by default, shown when card is clicked
+         ======================================== -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeProjectModal()">&times;</span>
+            <div class="modal-icon" id="modalIcon">🏥</div>
+            <h2 id="modalTitle">Project Title</h2>
+            <p id="modalDescription" class="modal-description">Project description goes here</p>
+
+            <div class="modal-section">
+                <h3>Required Skills</h3>
+                <div id="modalSkills" class="modal-skills"></div>
+            </div>
+
+            <div class="modal-section">
+                <h3>Project Details</h3>
+                <ul id="modalDetails" class="modal-details"></ul>
+            </div>
+
+            <button class="btn btn-primary btn-large">Apply as Expert</button>
+        </div>
+    </div>
+
+    <!-- Link to JavaScript file for interactivity -->
+    <script src="script.js"></script>
+</body>
+</html>
